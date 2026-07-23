@@ -4,6 +4,7 @@ A manually-compiled, source-traceable dataset covering the first 48-team FIFA Wo
 Cup (June–July 2026), plus a React/Recharts dashboard for exploring it.
 
 Compiled by **Jibrin Abi Precious**.
+🔗 **[View the live dashboard](https://world-cup-2026-dashboard-app.vercel.app/)**
 
 ## What's in here
 
