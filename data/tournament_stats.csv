@@ -1,0 +1,19 @@
+Metric,Value,Notes,Source (see Sources sheet)
+Teams,48,First-ever 48-team format,FIFA / Al Jazeera
+Matches played,104,Up from 64 in 2022,Statista / FIFA
+Total goals scored,308,2.96 goals/match average,FIFA (Livescore analysis)
+Goals per match (alt. cited),2.92,"Cited mid-tournament (through QFs, 96 matches); converges to ~2.96 by final",Inside FIFA
+Total attendance,6810966,Beat 1994 USA record of 3.59M by ~90%,Statista / The World Data
+Average attendance per match,65490,,Statista
+Stadium occupancy rate,99.7%,,Statista
+Host nations,3,"USA, Mexico, Canada — first tri-host World Cup",FIFA
+Host cities,16,,FIFA
+Clean sheets (tournament total),55,Out of 208 team-appearances = 26.44%,Livescore 'Through the Numbers'
+Players at tournament,1248,,Al Jazeera / TUDN migration census
+Players making WC debut,891,First World Cup appearance,Al Jazeera
+Fiber deployed,"161,000 km","~100,000 miles, ~4x circumference of Earth",Inside FIFA / TelecomLead
+Data transported (tournament+broadcast networks),"13,000,000 GB (13 PB)",,TelecomLead / Inside FIFA
+Verizon network data carried (US stadiums),~500 TB,29.2 TB during the final alone,TelecomLead / DCD
+FIFA.com unique visitors (group stage),130000000,,TelecomLead
+Video views across FIFA platforms,20 billion+,Through quarterfinal stage,Inside FIFA
+US final TV viewers,63000000,Fox (38.9M) + Telemundo/Peacock (23.9M); beat 2022's 22.3M,TelecomLead
